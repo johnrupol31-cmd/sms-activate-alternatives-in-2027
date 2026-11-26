@@ -1,8 +1,4 @@
 # sms-activate-alternatives-in-2027
----
-title: "SMS-Activate Alternatives in 2026: Best Replacements"
-description: "SMS-Activate shut down in December 2025. See what happened, how to avoid clone sites, and how to choose a reliable SMS activation service now."
----
 
 # SMS-Activate Alternatives in 2026: Where to Get Verification Numbers Now
 
