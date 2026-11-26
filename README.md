@@ -6,8 +6,6 @@ For years, SMS-Activate was the default answer to "where do I get a number for a
 
 Then, in late December 2025, it went dark. Top-ups stopped, the site went offline, and a lot of people were left with balances they couldn't use. If you're looking for **SMS Activate alternatives**, this guide covers what happened, what to watch out for, and how to pick a replacement that won't leave you stuck again.
 
-> **Disclosure:** this article is published by [Tiger SMS](https://tiger-sms.com/?utm_source=github&utm_medium=article&utm_content=am1145&utm_term={keyword}), one of the services on the list. We've tried to keep the selection criteria useful no matter which service you choose.
-
 ## Table of Contents
 
 - [What Happened to SMS-Activate](#what-happened-to-sms-activate)
@@ -56,7 +54,7 @@ Before you compare the top SMS Activate alternatives, decide what matters to you
 
 These are the top SMS Activate services people most often move to. Terms, prices, features, and stock change constantly, so check each provider's current offer against the checklist above before topping up.
 
-### Tiger SMS
+### Tiger SMS [Tiger SMS](https://tiger-sms.com/?utm_source=github&utm_medium=article&utm_content=am1145&utm_term={keyword})
 
 Tiger SMS sells temporary virtual numbers for SMS verification across a long list of services and countries. They're non-VoIP numbers from live operator SIM cards rather than generated ones, so they're treated as regular mobile lines.
 
