@@ -54,7 +54,7 @@ Before you compare the top SMS Activate alternatives, decide what matters to you
 
 These are the top SMS Activate services people most often move to. Terms, prices, features, and stock change constantly, so check each provider's current offer against the checklist above before topping up.
 
-### Tiger SMS [Tiger SMS](https://tiger-sms.com/?utm_source=github&utm_medium=article&utm_content=am1145&utm_term={keyword})
+### [Tiger SMS](https://tiger-sms.com/?utm_source=github&utm_medium=article&utm_content=am1145&utm_term={keyword})
 
 Tiger SMS sells temporary virtual numbers for SMS verification across a long list of services and countries. They're non-VoIP numbers from live operator SIM cards rather than generated ones, so they're treated as regular mobile lines.
 
